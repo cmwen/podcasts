@@ -1,0 +1,4 @@
+public/*.mp3 binary
+public/*.wav binary
+public/**/*.xml text eol=lf
+
